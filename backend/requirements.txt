@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+scikit-learn
+pandas
+reportlab
+faker
+google-generativeai
+python-dotenv

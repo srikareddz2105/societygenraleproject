@@ -1,0 +1,13 @@
+exception_id,system_impacted,department,risk_level,status,justification
+EXT-901,Core-Banking-DB,Engineering,CRITICAL,Active,Need urgent access to fix prod issue
+EXT-902,Swift-Payment-Gateway,Finance,CRITICAL,Expired,Temporary bypass for audit
+EXT-903,HR-Portal,HR,MEDIUM,Active,Local admin to install new software
+EXT-904,Customer-CRM,Sales,HIGH,Active,No MFA available on this old device
+EXT-905,Trading-API,Quant,CRITICAL,Active,Required for algo speed
+EXT-906,VPN-Gateway,IT,HIGH,Expired,Vendor needs remote access
+EXT-907,Backup-Server,DevOps,LOW,Active,Standard backup routine exception
+EXT-908,Core-Banking-DB,Data Science,HIGH,Active,Testing new ML model on live data
+EXT-909,Email-Server,Marketing,LOW,Active,Required for bulk senders
+EXT-910,Swift-Payment-Gateway,Engineering,CRITICAL,Expired,Emergency fix
+EXT-911,Cloud-Console,DevOps,HIGH,Active,MFA broken on this account
+EXT-912,Employee-Records,HR,MEDIUM,Expired,Required for external contractor
